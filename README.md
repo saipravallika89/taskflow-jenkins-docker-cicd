@@ -240,7 +240,7 @@ This screenshot demonstrates the GitHub SCM configuration, branch selection, Jen
 
 The Jenkins dashboard displays the successful execution of the pipeline stages.
 
-![Successful Pipeline](screenshots/jenkins-success.png)
+![Successful Pipeline](screenshots/jenkins-pipeline-success.png)
 
 ### 9.4 Jenkins Console Output
 
