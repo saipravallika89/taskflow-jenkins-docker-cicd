@@ -233,6 +233,8 @@ The repository contains the application source code, Dockerfile, Jenkinsfile and
 This screenshot demonstrates the GitHub SCM configuration, branch selection, Jenkinsfile path and Poll SCM settings.
 
 ![Jenkins Configuration](screenshots/jenkins-configuration.png)
+![Jenkins Configuration](screenshots/jenkins-configuration1.png)
+
 
 ### 9.3 Jenkins Pipeline Execution
 
